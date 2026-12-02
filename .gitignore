@@ -1,0 +1,5 @@
+.env
+/studyhub
+*.test
+web/node_modules/
+web/dist/

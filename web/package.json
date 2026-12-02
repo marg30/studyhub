@@ -1,0 +1,19 @@
+{
+  "name": "studyhub-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html src/styles.css dist/ && esbuild src/main.tsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV='\"production\"' --outfile=dist/app.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^6.0.0"
+  }
+}
